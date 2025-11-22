@@ -1,0 +1,14 @@
+D:\CODE\Generics\obj\Debug\net8.0\Generics.GeneratedMSBuildEditorConfig.editorconfig
+D:\CODE\Generics\obj\Debug\net8.0\Generics.AssemblyInfoInputs.cache
+D:\CODE\Generics\obj\Debug\net8.0\Generics.AssemblyInfo.cs
+D:\CODE\Generics\obj\Debug\net8.0\Generics.csproj.CoreCompileInputs.cache
+D:\CODE\Generics\bin\Debug\net8.0\Generics.exe
+D:\CODE\Generics\bin\Debug\net8.0\Generics.deps.json
+D:\CODE\Generics\bin\Debug\net8.0\Generics.runtimeconfig.json
+D:\CODE\Generics\bin\Debug\net8.0\Generics.dll
+D:\CODE\Generics\bin\Debug\net8.0\Generics.pdb
+D:\CODE\Generics\obj\Debug\net8.0\Generics.dll
+D:\CODE\Generics\obj\Debug\net8.0\refint\Generics.dll
+D:\CODE\Generics\obj\Debug\net8.0\Generics.pdb
+D:\CODE\Generics\obj\Debug\net8.0\Generics.genruntimeconfig.cache
+D:\CODE\Generics\obj\Debug\net8.0\ref\Generics.dll

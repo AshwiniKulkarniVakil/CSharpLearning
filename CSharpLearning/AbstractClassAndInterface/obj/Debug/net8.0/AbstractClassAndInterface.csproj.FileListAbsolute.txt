@@ -1,0 +1,14 @@
+D:\CODE\AbstractClassAndInterface\bin\Debug\net8.0\AbstractClassAndInterface.exe
+D:\CODE\AbstractClassAndInterface\bin\Debug\net8.0\AbstractClassAndInterface.deps.json
+D:\CODE\AbstractClassAndInterface\bin\Debug\net8.0\AbstractClassAndInterface.runtimeconfig.json
+D:\CODE\AbstractClassAndInterface\bin\Debug\net8.0\AbstractClassAndInterface.dll
+D:\CODE\AbstractClassAndInterface\bin\Debug\net8.0\AbstractClassAndInterface.pdb
+D:\CODE\AbstractClassAndInterface\obj\Debug\net8.0\AbstractClassAndInterface.GeneratedMSBuildEditorConfig.editorconfig
+D:\CODE\AbstractClassAndInterface\obj\Debug\net8.0\AbstractClassAndInterface.AssemblyInfoInputs.cache
+D:\CODE\AbstractClassAndInterface\obj\Debug\net8.0\AbstractClassAndInterface.AssemblyInfo.cs
+D:\CODE\AbstractClassAndInterface\obj\Debug\net8.0\AbstractClassAndInterface.csproj.CoreCompileInputs.cache
+D:\CODE\AbstractClassAndInterface\obj\Debug\net8.0\AbstractClassAndInterface.dll
+D:\CODE\AbstractClassAndInterface\obj\Debug\net8.0\refint\AbstractClassAndInterface.dll
+D:\CODE\AbstractClassAndInterface\obj\Debug\net8.0\AbstractClassAndInterface.pdb
+D:\CODE\AbstractClassAndInterface\obj\Debug\net8.0\AbstractClassAndInterface.genruntimeconfig.cache
+D:\CODE\AbstractClassAndInterface\obj\Debug\net8.0\ref\AbstractClassAndInterface.dll
